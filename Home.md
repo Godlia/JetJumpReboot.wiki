@@ -1,1 +1,2 @@
-Welcome to the JetJumpReboot wiki!
+# Welcome to the JetJumpReboot wiki!
+FAQ: https://github.com/Godlia/JetJumpReboot/wiki/FAQ---Frequently-Asked-Questions
