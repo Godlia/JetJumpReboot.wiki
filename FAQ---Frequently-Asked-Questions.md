@@ -1,1 +1,1 @@
-# Welcome to the JetJumpReboot wiki!
+# FAQ
