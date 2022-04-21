@@ -1,1 +1,0 @@
-Dette er wiki-siden for spillet mitt, her finner du litt forskjellig informasjon om koden etc.
