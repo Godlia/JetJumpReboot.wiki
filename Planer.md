@@ -1,5 +1,4 @@
-# Planer
-### Ønsker fremover
+## Planer fremover
 - [ ] Implementere multiplayer
 - [ ] Forskjellige fiender
 - [x] Forskjellige våpen
