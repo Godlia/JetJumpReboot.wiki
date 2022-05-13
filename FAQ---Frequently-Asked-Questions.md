@@ -1,3 +1,11 @@
+# Planer
+### Ønsker fremover
+- [ ] Implementere multiplayer
+- [ ] Forskjellige fiender
+- [x] Forskjellige våpen
+- [ ] Mer kunst og bakgrunner
+- [ ] Score-counter og leaderboard
+
 ### Hva er det?
 Jet Jump er et lite spill jeg bestemte meg å lage for at jeg skulle lære meg koding. 
 
