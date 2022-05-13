@@ -1,5 +1,3 @@
-# FAQ
-
 ### Hvordan starter man spillet?
 Gå til: https://github.com/Godlia/JetJumpReboot/releases
 Så trykk på "assets", og last ned .zip filen.
